@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research on topological defects, glassy plasticity, medium-range structure and relaxation, and statistical physics of learning.">
+  <meta name="color-scheme" content="light">
+  <title>Research | Zhen Wei Wu's Research Group</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <!-- SHARED HEADER: keep this block the same in all four HTML files. -->
+  <header class="site-header">
+    <p class="site-title"><a href="index.html">Zhen Wei Wu's Research Group</a></p>
+    <p class="site-subtitle">Statistical and Computational Physics of Glasses and Disordered Systems</p>
+    <p class="affiliation"><a href="https://dimst.cas.cn/">Dongguan Institute of Materials Science and Technology</a>, Chinese Academy of Sciences</p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="people.html">People</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Research</h1>
+    <p>We are working on the computational statistical physics of disordered materials,
+        nonequilibrium systems and glass physics for neural networks.</p>
+    <p class="page-index">On this page:
+      <a href="#defects">Defects and plasticity</a> &middot;
+      <a href="#structure">Structure and dynamics</a> &middot;
+      <a href="#learning">Neural networks</a> &middot;
+      <a href="#methods">Methods</a></p>
+
+    <!-- RESEARCH SECTION: each section is ordinary editable HTML. -->
+    <section class="research-section" id="defects">
+      <h2>Topological defects and plasticity in glasses</h2>
+      <p>In a crystal, defects provide a natural starting point for understanding mechanical
+        response. In a glass, the absence of a periodic reference structure makes an analogous
+        description less straightforward. We approach this problem through the geometry and
+        topology of vibrational eigenvector fields.</p>
+      <p>Our work on a two-dimensional model glass connects negatively charged topological
+        defects with the locations of plastic events under quasistatic shear. A subsequent
+        study in three dimensions examines the spatial organization of these defects and its
+        relationship with the morphology of plastic rearrangements. The central question is
+        how the vibrational geometry of an undeformed glass constrains where and how it dissipates energy.</p>
+      <ul class="reading-list">
+        <li>
+          <a href="publications.html#wu2023">Topology of vibrational modes predicts plastic events in glasses</a>,
+          <em>Nature Communications</em> <strong>14</strong>, 2955 (2023).</li>
+        <li>
+          <a href="publications.html#wu2026geometry">On the geometry of topological defects in glasses</a>,
+          <em>Nature Communications</em> <strong>17</strong>, 217 (2026).</li>
+      </ul>
+      <figure>
+        <img src="images/Featured_Image_nc2025.png" alt="Topological filaments in a particular normal mode" style="width:90%; height:auto; display:block;margin: 0 auto;" loading="lazy">
+        <figcaption style="text-align: center;">Featured image: Dancing Zeros in 3D. (NatComm2026)</figcaption>
+      </figure>
+    </section>
+
+    <section class="research-section" id="structure">
+      <h2>Structure and dynamics of glass-forming liquids</h2>
+      <p>Local atomic environments are only part of the structural description of a liquid.
+        How those environments connect over intermediate distances can also matter for
+        relaxation and glass formation. We use local connectivity, graph representations,
+        and time correlation functions to study this connection in metallic glass-forming systems.</p>
+      <p>Studies of icosahedral networks relate medium-range organization to structural
+        relaxation and glass-forming ability. Work on local connectivity further distinguishes
+        stretched and compressed relaxation, while the graph-dynamics perspective asks how
+        properties of evolving structural networks are reflected in particle motion.</p>
+      <p>Related work addresses transport anomalies and the breakdown of the Stokes-Einstein
+        relation. We examine structural, kinetic and thermodynamic descriptions of these
+        phenomena and how these descriptions complement one another.</p>
+      <ul class="reading-list">
+        <li><a href="publications.html#wu2015">Hidden topological order and glass-forming ability</a>,
+          <em>Nature Communications</em> <strong>6</strong>, 6035 (2015).</li>
+        <li><a href="publications.html#wu2016">Critical scaling of icosahedral medium-range order</a>,
+          <em>Scientific Reports</em> <strong>6</strong>, 35967 (2016).</li>
+        <li><a href="publications.html#wu2018">Stretched and compressed relaxation</a>,
+          <em>Nature Communications</em> <strong>9</strong>, 5334 (2018).</li>
+        <li><a href="publications.html#zhou2025">Graph-Dynamics correspondence</a>,
+          <em>Communications in Theoretical Physics</em> <strong>77</strong>, 097601 (2025).</li>
+        <li><a href="publications.html#ma2026">Dynamic anomaly: a Griffiths-like perspective</a>,
+          <em>Physical Review B</em> <strong>113</strong>, 184202 (2026).</li>
+        <li><a href="publications.html#wu2026">Effective single-particle collision criterion</a>,
+          <em>Chinese Physics B</em> <strong>35</strong>, 056402 (2026).</li>
+      </ul>
+      <figure>
+        <img src="images/Neighboring states near the G-region.png" alt="Describe the physical quantities and visible features." style="width:100%; height:auto; display:block;margin: 0 auto;" loading="lazy">
+        <figcaption style="text-align: center;">Highlight: Griffiths-like-state perspective. (PRB2026)</figcaption>
+      </figure>
+    </section>
+
+    <section class="research-section" id="learning">
+      <h2>Statistical physics of neural networks</h2>
+      <p><em>Developing research direction.</em> We are interested in using the concepts of
+        glass physics and statistical mechanics to understand neural networks as a
+        many-body complex system.</p>
+      <p>Questions of interest include the organization of state and loss landscapes,
+        as well the relation between collective dynamics and learning.
+        The emphasis is on understanding the physical principles underlying
+        their organization and learning dynamics.</p>
+      <p class="note">We are actively seeking like-minded researchers and students with backgrounds in machine learning and computational neuroscience to join us in exploring this emerging research direction.</p>
+    </section>
+
+    <section class="research-section" id="methods">
+      <h2>Methods</h2>
+      <p>Our tools include molecular dynamics, normal-mode analysis, structural and
+        time-correlation functions measurements, graph-based descriptions, and eigenmode geometry analysis.</p>
+      <p><a href="publications.html">Publications</a> contain the technical details and
+        references for the individual studies.</p>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER: update the date manually after substantive edits. -->
+  <footer class="site-footer">
+    <p><span lang="zh-CN">武振伟课题组 &middot; 中国科学院东莞材料科学与技术研究所</span></p>
+    <p><a href="mailto:zwwu@dimst.ac.cn">zwwu@dimst.ac.cn</a> &middot; Updating date, 1 December 2026 <span class="back-top">&middot; <a href="#top">Back to top</a></span></p>
+  </footer>
+</body>
+</html>

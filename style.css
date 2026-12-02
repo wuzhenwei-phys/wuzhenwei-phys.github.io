@@ -1,0 +1,108 @@
+/* Ordinary HTML + one shared stylesheet. No framework, script or build step. */
+:root {
+  color-scheme: light;
+  --text: #111;
+  --link: #164f9b;
+  --visited: #584283;
+  --rule: #b5b5b5;
+  --page-width: 940px;
+}
+* { box-sizing: border-box; }
+html { background: #fff; scroll-padding-top: 20px; }
+body {
+  max-width: var(--page-width);
+  margin: 28px auto 36px;
+  padding: 0 30px;
+  color: var(--text);
+  background: #fff;
+  font-family: Georgia, 'Times New Roman', 'Songti SC', SimSun, serif;
+  font-size: 17px;
+  line-height: 1.55;
+  overflow-wrap: break-word;
+}
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+p { margin: 0 0 12px; }
+h1, h2, h3 { line-height: 1.25; color: var(--text); }
+h1 { font-size: 27px; margin: 0 0 16px; }
+h2 { font-size: 23px; margin: 30px 0 11px; }
+h3 { font-size: 18px; margin: 20px 0 8px; }
+ul, ol { padding-left: 24px; margin: 8px 0 16px; }
+li { margin-bottom: 8px; padding-left: 2px; }
+.site-header { margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.site-title { font-size: 28px; font-weight: bold; line-height: 1.25; margin: 0 0 4px; }
+.site-title a, .site-title a:visited { color: var(--text); text-decoration: none; }
+.site-title a:hover { text-decoration: underline; }
+.site-subtitle { font-style: italic; margin: 0 0 3px; }
+.affiliation { font-size: 15px; margin: 0; line-height: 1.5; }
+.main-nav { margin-top: 14px; font-size: 17px; }
+.main-nav ul { display: flex; flex-wrap: wrap; list-style: none; gap: 5px 0; margin: 0; padding: 0; }
+.main-nav li { padding: 0; margin: 0; }
+.main-nav li + li::before { content: '|'; color: #777; padding: 0 13px; }
+.main-nav a[aria-current='page'] { color: var(--text); font-weight: bold; text-decoration: none; }
+.intro { margin: 0 0 18px; }
+.contact-line, .page-index { font-size: 15px; line-height: 1.65; }
+.page-index { margin: 0 0 22px; }
+.research-list { padding-left: 23px; }
+.research-list li { margin-bottom: 12px; }
+.research-list p { margin: 3px 0 0; }
+.publication-list { padding-left: 25px; }
+.publication-list li { margin-bottom: 15px; }
+.publication-list .paper-title { font-weight: normal; }
+.publication-list .authors, .publication-list .venue { font-size: 15.5px; line-height: 1.5; }
+.publication-list .authors { display: block; }
+.publication-list .paper-links { font-size: 14px; white-space: nowrap; }
+.publication-list .paper-links a { margin-left: 7px; }
+.pub-years { margin-top: 12px; }
+.pub-year { margin-top: 27px; }
+.news-list { list-style: none; padding: 0; }
+.news-list li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 12px; margin-bottom: 10px; }
+.news-list time { white-space: nowrap; }
+.news-list p { margin: 0; }
+.note { font-size: 15px; color: #444; }
+.reading-list { font-size: 16px; }
+.reading-list li { margin-bottom: 7px; }
+.research-section { margin-top: 25px; }
+.research-section h2 { margin-top: 0; }
+.career-list { list-style: none; padding: 0; }
+.career-list li { display: grid; grid-template-columns: 115px minmax(0, 1fr); gap: 12px; margin: 0 0 9px; }
+.career-list .period { font-variant-numeric: tabular-nums; }
+address { font-style: normal; }
+figure { margin: 18px auto; max-width: 660px; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 14px; line-height: 1.5; margin-top: 7px; }
+.portrait { width: 150px; height: auto; float: right; margin: 0 0 15px 24px; }
+.site-footer { clear: both; border-top: 1px solid var(--rule); margin-top: 30px; padding-top: 12px; font-size: 13px; line-height: 1.6; }
+.site-footer p { margin-bottom: 3px; }
+.skip-link { position: absolute; left: 12px; top: -100px; background: white; padding: 6px 10px; }
+.skip-link:focus { top: 8px; }
+@media (max-width: 600px) {
+  body { margin: 18px auto 25px; padding: 0 18px; font-size: 16px; line-height: 1.55; }
+  .site-title { font-size: 24px; }
+  .affiliation { font-size: 14px; }
+  .site-subtitle { font-size: 15px; }
+  .main-nav { font-size: 16px; }
+  .main-nav li + li::before { padding: 0 9px; }
+  h1 { font-size: 25px; }
+  h2 { font-size: 22px; margin-top: 26px; }
+  h3 { font-size: 18px; }
+  .news-list li { grid-template-columns: 86px minmax(0, 1fr); gap: 9px; }
+  .news-list time { font-size: 14px; padding-top: 2px; }
+  .career-list li { grid-template-columns: 95px minmax(0, 1fr); gap: 10px; }
+  .publication-list .authors, .publication-list .venue { font-size: 14.5px; }
+  .site-footer { font-size: 12px; }
+}
+@media (max-width: 360px) {
+  .main-nav li + li::before { padding: 0 6px; }
+  .main-nav { font-size: 15px; }
+}
+@media print {
+  body { max-width: none; margin: 0; padding: 0; font-size: 11pt; color: #000; }
+  a, a:visited { color: #000; }
+  .main-nav, .skip-link, .page-index, .back-top { display: none; }
+  h1, h2, h3 { break-after: avoid; }
+  li, figure { break-inside: avoid; }
+  .site-footer { font-size: 9pt; }
+}
